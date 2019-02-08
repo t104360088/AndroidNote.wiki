@@ -21,8 +21,10 @@ dependencies {
 在這裡我們可以定義SQL中的表與列...ToBeContinue
 
 ## 參考資料
-[Kotlin + Room 使用初體驗](https://medium.com/jastzeonic/kotlin-room-%E4%BD%BF%E7%94%A8%E5%88%9D%E9%AB%94%E9%A9%97-f3af4f8ddc80)
-[Android Room Library 簡單使用](https://juejin.im/entry/59835b34f265da3e252a06e1)
-[快速掌握Room數據庫框架（附Demo）](https://www.jianshu.com/p/72c8efc3ad87)
+[Kotlin + Room 使用初體驗](https://medium.com/jastzeonic/kotlin-room-%E4%BD%BF%E7%94%A8%E5%88%9D%E9%AB%94%E9%A9%97-f3af4f8ddc80)<br>
+[Android Room Library 簡單使用](https://juejin.im/entry/59835b34f265da3e252a06e1)<br>
+[快速掌握Room數據庫框架（附Demo）](https://www.jianshu.com/p/72c8efc3ad87)<br>
+[安卓架構组件(6)-Room持久化類庫](https://www.jianshu.com/p/587f48dccf0a?utm_campaign=maleskine&utm_content=note&utm_medium=seo_notes&utm_source=recommendation)<br>
+[Room Persistence Library（官方翻譯）](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2017/0525/7971.html)<br>
 
 
