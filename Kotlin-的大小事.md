@@ -5,12 +5,12 @@
 所以進入的唯一情況為有值的Array
 
 # 字串處理與正規表達式
-在維護學校專案的時候，遇到這個問題，所以記錄下來。
-專案中有貼文功能，需要加入#字號標記，讓使用者可以標記這個貼文的類型
-但是這個該怎麼做呢? 就是使用正規表達式來完成，運用它我們可以判斷字串是否符合格式
-判斷出來後，我們要加入點擊事件，讓#的標記可以點擊，並找出所有相關的文章
-而這個就需要使用到Spannable，其中的子類別SpannableString或SpannableStringBuilder
-這裡我們使用SpannableStringBuilder來做，因為它可以使用append加入字串，不像SpannableString會把文字訂死
+在維護學校專案的時候，遇到這個問題，所以記錄下來。<br>
+專案中有貼文功能，需要加入#字號標記，讓使用者可以標記這個貼文的類型<br>
+但是這個該怎麼做呢? 就是使用正規表達式來完成，運用它我們可以判斷字串是否符合格式<br>
+判斷出來後，我們要加入點擊事件，讓#的標記可以點擊，並找出所有相關的文章<br>
+而這個就需要使用到Spannable，其中的子類別SpannableString或SpannableStringBuilder<br>
+這裡我們使用SpannableStringBuilder來做，因為它可以使用append加入字串，不像SpannableString會把文字訂死<br>
 
 ````
 var content = getItem(position).content  //取得item的content字串
@@ -54,3 +54,12 @@ holder.tv_content.text = ssb  //textView設置
 holder.tv_content.movementMethod = LinkMovementMethod.getInstance()  //最後需加入此段，才有點擊事件
             
 ````
+# TextView 跑馬燈
+在xml設置
+````
+android:singleLine="true"  //必須設定為單行
+android:ellipsize="marquee"  //若有超出textView的文字則變跑馬燈
+android:marqueeRepeatLimit="-1"  //跑馬燈循環次數，-1為無限次
+````
+最後要讓這個textView獲取焦點<br>
+直接使用isSelected = true 強制它被選中即可<br>
