@@ -61,15 +61,15 @@ android:singleLine="true"  //必須設定為單行
 android:ellipsize="marquee"  //若有超出textView的文字則變跑馬燈
 android:marqueeRepeatLimit="-1"  //跑馬燈循環次數，-1為無限次
 ````
-最後要讓這個textView獲取焦點<br>
-直接使用isSelected = true 強制它被選中即可<br>
+最後要讓這個textView獲取焦點(任何獲取方式都可以，但需確定有獲取)<br>
+直接使用textView.isSelected = true 強制它被選中即可<br>
 
 # LinearLayout動態生成View的問題
 當要使用linearlayout動態生成item時，會遇到item無法均分的現象<br>
 只要是因為在addView()時會把之前設定的weight取消<br>
 解決方式就是在addView的同時，加入位置設定<br>
-`
+```
 //child為要加入的item元件，第二參數為此元件的位置設定(寬、高、權重)
 addView(child, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
-`
+```
 參考：http://nobodycare.me/2015/01/09/android-linear-layout-weight-setting-when-adding-child-dynamically/
