@@ -73,3 +73,15 @@ android:marqueeRepeatLimit="-1"  //跑馬燈循環次數，-1為無限次
 addView(child, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
 ```
 參考：http://nobodycare.me/2015/01/09/android-linear-layout-weight-setting-when-adding-child-dynamically/
+
+# 屏蔽 ListView 點擊效果
+有時候我們希望清單是沒有點擊效果的，那我們可以怎麼做呢?<br>
+* 在xml中，將清單點擊效果變成透明 `android:listSelector="@android:color/transparent" `
+* 重寫Adapter將item變成不可點擊(最直接且有效)
+```
+override fun areAllItemsEnabled() { return false }
+override fun isEnabled(position: Int) { return false }
+```
+參考：
+https://blog.csdn.net/maxwell_nc/article/details/49444887<br>
+https://blog.csdn.net/pvpheroszw/article/details/51385789<br>
