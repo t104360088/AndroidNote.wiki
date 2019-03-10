@@ -83,5 +83,5 @@ override fun areAllItemsEnabled() { return false }
 override fun isEnabled(position: Int) { return false }
 ```
 參考：<br>
-https://blog.csdn.net/maxwell_nc/article/details/49444887<br>
 https://blog.csdn.net/pvpheroszw/article/details/51385789<br>
+https://blog.csdn.net/maxwell_nc/article/details/49444887<br>
